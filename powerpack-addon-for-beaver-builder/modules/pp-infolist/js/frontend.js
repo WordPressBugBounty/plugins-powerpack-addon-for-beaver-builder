@@ -39,6 +39,10 @@
 			var layout = this.layout;
 			var breakpoints = this._getBreakpoints();
 
+			if ( '' === layout.large ) {
+				layout.large = layout.desktop;
+			}
+
 			if ( '' === layout.medium ) {
 				layout.medium = layout.large;
 			}
@@ -53,12 +57,19 @@
 			if ( window.innerWidth <= breakpoints.medium ) {
 				return layout.medium;
 			}
+			if ( window.innerWidth <= breakpoints.large ) {
+				return layout.large;
+			}
 
-			return layout.large;
+			return layout.desktop;
 		},
 
 		_getBreakpoints: function() {
 			var breakpoints = this.breakpoints;
+
+			if ( '' === breakpoints.large ) {
+				breakpoints.large = 1280;
+			}
 
 			if ( '' === breakpoints.medium ) {
 				breakpoints.medium = 1024;

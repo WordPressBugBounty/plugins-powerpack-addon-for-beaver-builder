@@ -1,12 +1,13 @@
+<?php
+	$classes = '';
+	if ( $settings->icon_animation ) {
+		$classes = esc_js( $settings->icon_animation );
+	} else {
+		$classes= '';
+	}
+?>
 (function($) {
 
-	<?php $classes = '';
-	if( $settings->icon_animation ) {
-		$classes = $settings->icon_animation;
-	}
-	else {
-		$classes= '';
-	} ?>
 	$('.fl-node-<?php echo $id; ?> .pp-infobox').on('mouseenter', function() {
 		$('.fl-node-<?php echo $id; ?> .pp-icon-wrapper').addClass(' <?php echo $classes; ?>');
 	});

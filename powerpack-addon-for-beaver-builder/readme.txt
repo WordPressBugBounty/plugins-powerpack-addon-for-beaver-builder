@@ -3,8 +3,8 @@ Contributors: ideaboxcreations, puneetsahalot, ibachal, jainnidhi
 Tags: beaver builder, beaver builder free, beaver addons, beaver builder addon, beaver builder add ons, beaver builder lite, beaver builder modules, beaver builder addons, beaver builder extensions, beaver addon, beaver builder plugin, beaver builder wordpress
 Requires at least: 4.6
 Requires PHP: 7.4
-Tested up to: 7.1.4
-Stable tag: 1.3.3
+Tested up to: 7.2
+Stable tag: 1.3.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -200,7 +200,11 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 == Changelog ==
 
-= 1.3.3 - November 12, 2024 =
+= 1.3.4 - December 9, 2026 =
+*	Security: Info List - Potential XSS vulnerability fixed
+*	Security: Info Box - Potential XSS vulnerability fixed
+
+= 1.3.3 - November 12, 2026 =
 *   Security: Dual Button - Improved sanitization for button effect classes
 
 = 1.3.2 - October 15, 2026 =

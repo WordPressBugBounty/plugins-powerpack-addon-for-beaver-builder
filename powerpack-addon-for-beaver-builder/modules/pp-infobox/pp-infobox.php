@@ -262,19 +262,32 @@ class PPInfoBoxModule extends FLBuilderModule {
 	{
 		$photo = FLBuilderPhoto::get_attachment_data($this->settings->image_select);
 
-		if(!empty($photo->alt)) {
-			return htmlspecialchars($photo->alt);
-		}
-		else if(!empty($photo->description)) {
-			return htmlspecialchars($photo->description);
-		}
-		else if(!empty($photo->caption)) {
-			return htmlspecialchars($photo->caption);
-		}
-		else if(!empty($photo->title)) {
-			return htmlspecialchars($photo->title);
+		if ( ! empty( $photo->alt ) ) {
+			return htmlspecialchars( $photo->alt );
+		} elseif( ! empty( $photo->description ) ) {
+			return htmlspecialchars( $photo->description );
+		} elseif( ! empty( $photo->caption ) ) {
+			return htmlspecialchars( $photo->caption );
+		} elseif( ! empty( $photo->title ) ) {
+			return htmlspecialchars( $photo->title );
 		}
 	}
+
+	/**
+     * Sanitize layout value
+     *
+     * @param int|string $value Setting to sanitize.
+     * @param int $default Default layout value.
+     * @return int
+     */
+    public static function sanitize_layout( $value, $default = 5 ) {
+        $value = absint( $value );
+        // Ensure the layout value is within the valid range (0-6).
+        if ( $value < 0 || $value > 6 ) {
+            $value = absint( $default );
+        }
+        return $value;
+    }
 }
 
 /**
@@ -300,6 +313,7 @@ FLBuilder::register_module('PPInfoBoxModule', array(
 							'2'         => __('Icon at Right with Title', 'bb-powerpack'),
 							'6'         => __('Icon below Title', 'bb-powerpack'),
 						),
+						'sanitize'  => array( 'PPInfoBoxModule::sanitize_layout', '5' ),
 						'toggle' => array(
 							'1' => array(
 								'tabs'     => array('icon_styles'),

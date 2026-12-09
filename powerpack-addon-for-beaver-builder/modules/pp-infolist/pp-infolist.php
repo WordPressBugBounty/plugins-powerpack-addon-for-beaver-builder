@@ -83,6 +83,22 @@ class PPInfoListModule extends FLBuilderModule {
 
 		return $settings;
 	}
+
+    /**
+     * Sanitize layout value
+     *
+     * @param int|string $value Setting to sanitize.
+     * @param int $default Default layout value.
+     * @return int
+     */
+    public static function sanitize_layout( $value, $default = 1 ) {
+        $value = absint( $value );
+        // Ensure the layout value is within the valid range (1-3).
+        if ( $value < 1 || $value > 3 ) {
+            $value = absint( $default );
+        }
+        return $value;
+    }
 }
 
 /**
@@ -104,6 +120,7 @@ FLBuilder::register_module('PPInfoListModule', array(
                             '2'     => __('Right', 'bb-powerpack'),
                             '3'     => __('Top', 'bb-powerpack'),
 						),
+                        'sanitize'  => array( 'PPInfoListModule::sanitize_layout', '1' ),
 						'responsive' => true,
 						'preview'	=> array(
 							'type'	=> 'refresh',

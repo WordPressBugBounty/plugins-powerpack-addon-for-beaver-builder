@@ -1,6 +1,4 @@
 <?php
-$layout = $settings->layouts;
-
 FLBuilderCSS::dimension_field_rule( array(
 	'settings'		=> $settings,
 	'setting_name'	=> 'item_padding',
