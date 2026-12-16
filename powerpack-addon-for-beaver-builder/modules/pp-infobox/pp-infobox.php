@@ -232,11 +232,11 @@ class PPInfoBoxModule extends FLBuilderModule {
 			<div class="pp-infobox-button pp-button-wrap">
 				<<?php echo $link_tag; ?> class="pp-more-link pp-button<?php echo $button_class; ?>" href="<?php echo esc_url( do_shortcode( $settings->link ) ); ?>" role="button" target="<?php echo esc_attr( $settings->link_target ); ?>"<?php echo $nofollow; ?>>
 					<?php if ( isset( $settings->button_icon ) && 'left' === $settings->button_icon_aligment ) { ?>
-						<i class="pp-button-icon pp-button-icon-left <?php echo $settings->button_icon; ?>"></i>
+						<i class="pp-button-icon pp-button-icon-left <?php echo esc_attr( $settings->button_icon ); ?>"></i>
 					<?php } ?>
 					<?php echo $settings->pp_infobox_read_more_text; ?>
 					<?php if ( isset( $settings->button_icon ) && 'right' === $settings->button_icon_aligment ) { ?>
-						<i class="pp-button-icon pp-button-icon-right <?php echo $settings->button_icon; ?>"></i>
+						<i class="pp-button-icon pp-button-icon-right <?php echo esc_attr( $settings->button_icon ); ?>"></i>
 					<?php } ?>
 				</<?php echo $link_tag; ?>>
 			</div>

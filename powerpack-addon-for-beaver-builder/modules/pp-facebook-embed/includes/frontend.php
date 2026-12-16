@@ -35,7 +35,7 @@ if ( '' != $settings->width ) {
 foreach ( $attrs as $key => $value ) {
 	$attr .= $key;
 	if ( ! empty( $value ) ) {
-		$attr .= '=' . $value;
+		$attr .= '="' . $value . '"';
 	}
 
 	$attr .= ' ';

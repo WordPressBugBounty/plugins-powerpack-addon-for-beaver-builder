@@ -3,7 +3,7 @@ $use_schema = apply_filters( 'pp_business_hours_enable_schema', true, $settings 
 ?>
 <div class="pp-business-hours-content clearfix"<?php echo $use_schema ? ' itemscope itemtype="http://schema.org/LocalBusiness"' : ''; ?>>
 	<?php if ( $use_schema ) : ?>
-	<meta itemprop="name" content="<?php echo get_bloginfo('name'); ?>" />
+	<meta itemprop="name" content="<?php echo esc_attr( get_bloginfo('name') ); ?>" />
 	<?php
 	// Fetch logo from theme or filter.
 	$image = '';
@@ -17,7 +17,7 @@ $use_schema = apply_filters( 'pp_business_hours_enable_schema', true, $settings 
 	$image = apply_filters( 'pp_business_hours_publisher_image_url', $image );
 	if ( $image ) {
 		echo '<div itemprop="image" itemscope itemtype="https://schema.org/ImageObject">';
-		echo '<meta itemprop="url" content="' . $image . '">';
+		echo '<meta itemprop="url" content="' . esc_url( $image ) . '">';
 		echo '</div>';
 	}
 	endif;

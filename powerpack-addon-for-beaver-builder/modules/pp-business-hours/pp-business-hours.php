@@ -163,7 +163,7 @@ class PPBusinessHoursModule extends FLBuilderModule {
 		}
 
 		if ( $timing->hours_type == 'day' ) { ?>
-			<link itemprop="dayOfWeek" href="http://schema.org/<?php echo $timing->title; ?>" /><?php echo $title; ?>
+			<link itemprop="dayOfWeek" href="http://schema.org/<?php echo esc_attr( $timing->title ); ?>" /><?php echo $title; ?>
 		<?php } else { ?>
 			<?php echo $title; ?>
 		<?php }

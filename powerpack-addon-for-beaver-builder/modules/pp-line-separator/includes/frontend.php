@@ -18,7 +18,7 @@
 		</div>
 	<?php } ?>
 	<?php if( $settings->line_separator == 'line_with_icon' ) { ?>
-		<div class="pp-line-separator-inner pp-line-icon <?php echo $settings->separator_alignment; ?>">
+		<div class="pp-line-separator-inner pp-line-icon <?php echo esc_attr( $settings->separator_alignment ); ?>">
 			<div class="pp-line-separator-inner pp-icon-image">
 				<?php if( $settings->icon_image_select == 'icon' ) { ?>
 					<div class="pp-line-separator pp-icon-wrap">

@@ -1,6 +1,6 @@
 <?php
 
-$atts = array();
+$attrs = array();
 $attr = ' ';
 $style = 'min-height:1px;';
 
@@ -25,7 +25,7 @@ $attrs = apply_filters( 'pp_facebook_comments_html_attrs', $attrs, $settings );
 foreach ( $attrs as $key => $value ) {
 	$attr .= $key;
 	if ( ! empty( $value ) ) {
-		$attr .= '=' . $value;
+		$attr .= '="' . $value . '"';
 	}
 
 	$attr .= ' ';

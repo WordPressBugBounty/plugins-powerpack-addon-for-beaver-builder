@@ -4,7 +4,7 @@ Tags: beaver builder, beaver builder free, beaver addons, beaver builder addon, 
 Requires at least: 4.6
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 1.3.4
+Stable tag: 1.3.4.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,15 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 
 == Changelog ==
+
+= 1.3.4.1 - December 16, 2026 =
+*	Security: Info Box - Further XSS vulnerability hardening
+*	Security: Breadcrumbs - Potential XSS vulnerability hardening
+*	Security: Smart Headings - Potential XSS vulnerability hardening
+*	Security: Divider - Potential XSS vulnerability hardening
+*	Security: Business Hours - Potential XSS vulnerability hardening
+*	Security: Twitter Timeline - Potential XSS vulnerability hardening
+*	Security: Contact Form 7 Styler - Potential content injection vulnerability hardening
 
 = 1.3.4 - December 9, 2026 =
 *	Security: Info List - Potential XSS vulnerability fixed

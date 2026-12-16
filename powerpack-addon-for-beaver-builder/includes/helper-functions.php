@@ -501,3 +501,9 @@ if ( ! function_exists( 'pp_esc_tags' ) ) {
 		return $default;
 	}
 }
+
+if ( ! function_exists( 'pp_esc_align' ) ) {
+	function pp_esc_align( $value, $default = 'center' ) {
+		return in_array( $value, array( 'left', 'center', 'right' ) ) ? $value : $default;
+	}
+}

@@ -17,7 +17,7 @@ div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-prefix {
 }
 
 div.fl-node-<?php echo $id; ?> .pp-heading-content {
-	text-align: <?php echo $settings->heading_alignment; ?>;
+	text-align: <?php echo pp_esc_align( $settings->heading_alignment ); ?>;
 }
 
 div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading {
@@ -556,11 +556,44 @@ div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator.line_wi
 }
 <?php } ?>
 
+@media only screen and (max-width: <?php echo $global_settings->large_breakpoint; ?>px) {
+	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator .pp-heading-separator-align,
+	div.fl-node-<?php echo $id; ?> .pp-heading-content {
+		<?php if ( isset( $settings->heading_alignment_large ) ) { ?>
+		text-align: <?php echo pp_esc_align( $settings->heading_alignment_large ); ?>;
+		<?php } ?>
+	}
+	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator .pp-separator-line {
+		<?php if ( isset( $settings->heading_alignment_large ) ) { ?>
+			<?php if ( 'right' == $settings->heading_alignment_large ) { ?>
+				float: right;
+			<?php } ?>
+			<?php if ( 'left' == $settings->heading_alignment_large ) { ?>
+				float: left;
+			<?php } ?>
+			<?php if ( 'center' == $settings->heading_alignment_large ) { ?>
+				margin: 0 auto;
+				float: none;
+			<?php } ?>
+		<?php } ?>
+	}
+	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-prefix {
+		<?php if ( isset( $settings->heading_alignment_large ) ) { ?>
+		<?php if ( 'left' === $settings->heading_alignment_large ) { ?>
+			padding-left: 0 !important;
+		<?php } ?>
+		<?php if ( 'right' === $settings->heading_alignment_large ) { ?>
+			padding-right: 0 !important;
+		<?php } ?>
+		<?php } ?>
+	}
+}
+
 @media only screen and (max-width: <?php echo $global_settings->medium_breakpoint; ?>px) {
 	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator .pp-heading-separator-align,
 	div.fl-node-<?php echo $id; ?> .pp-heading-content {
 		<?php if ( isset( $settings->heading_alignment_medium ) ) { ?>
-		text-align: <?php echo $settings->heading_alignment_medium; ?>;
+		text-align: <?php echo pp_esc_align( $settings->heading_alignment_medium ); ?>;
 		<?php } ?>
 	}
 	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator .pp-separator-line {
@@ -607,7 +640,7 @@ div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator.line_wi
 	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator .pp-heading-separator-align,
 	div.fl-node-<?php echo $id; ?> .pp-heading-content {
 		<?php if ( isset( $settings->heading_alignment_responsive ) ) { ?>
-		text-align: <?php echo $settings->heading_alignment_responsive; ?>;
+		text-align: <?php echo pp_esc_align( $settings->heading_alignment_responsive ); ?>;
 		<?php } ?>
 	}
 	div.fl-node-<?php echo $id; ?> .pp-heading-content .pp-heading-separator .pp-separator-line {

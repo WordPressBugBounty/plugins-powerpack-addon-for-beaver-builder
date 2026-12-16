@@ -3,14 +3,14 @@
 <?php } else { ?>
 	<div class="pp-list-item-content">
 <?php } ?>
-<div class="pp-icon-wrapper animated <?php echo $classes; ?>">
+<div class="pp-icon-wrapper animated <?php echo esc_attr( $classes ); ?>">
 	<div class="pp-infolist-icon">
 		<div class="pp-infolist-icon-inner">
 			<?php if ( $item->icon_type == 'icon' ) { ?>
-				<span class="pp-icon <?php echo $item->icon_select; ?>" role="presentation"></span>
+				<span class="pp-icon <?php echo esc_attr( $item->icon_select ); ?>" role="presentation"></span>
 			<?php } else { ?>
 				<?php if ( isset( $item->image_select_src ) && ! empty( $item->image_select_src ) ) { ?>
-				<img src="<?php echo esc_url( $item->image_select_src ); ?>" alt="<?php echo get_the_title( absint( $item->image_select ) ); ?>"<?php echo pp_get_image_size_attrs( $item->image_select ); ?> role="presentation" />
+				<img src="<?php echo esc_url( $item->image_select_src ); ?>" alt="<?php echo esc_attr( get_the_title( absint( $item->image_select ) ) ); ?>"<?php echo pp_get_image_size_attrs( $item->image_select ); ?> role="presentation" />
 				<?php } ?>
 			<?php } ?>
 		</div>

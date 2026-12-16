@@ -5,9 +5,9 @@ $style = 'min-height:1px';
 
 $class = array( 'pp-facebook-widget' );
 
-$attrs['data-layout']      = $settings->layout;
-$attrs['data-colorscheme'] = $settings->color_scheme;
-$attrs['data-size']        = $settings->size;
+$attrs['data-layout']      = esc_attr( $settings->layout );
+$attrs['data-colorscheme'] = esc_attr( $settings->color_scheme );
+$attrs['data-size']        = esc_attr( $settings->size );
 $attrs['data-show-faces']  = ( 'yes' == $settings->show_faces ) ? 'true' : 'false';
 
 if ( 'like' == $settings->button_type || 'recommend' == $settings->button_type ) {
@@ -27,7 +27,7 @@ if ( 'like' == $settings->button_type || 'recommend' == $settings->button_type )
 foreach ( $attrs as $key => $value ) {
 	$attr .= $key;
 	if ( ! empty( $value ) ) {
-		$attr .= '=' . $value;
+		$attr .= '="' . $value . '"';
 	}
 
 	$attr .= ' ';

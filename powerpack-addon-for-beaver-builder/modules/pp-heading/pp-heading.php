@@ -297,12 +297,12 @@ class PPHeadingModule extends FLBuilderModule {
 		$settings  = $this->settings;
 		$separator = $settings->heading_separator;
 
-		if ( in_array( $settings->heading_separator, array( 'no_spacer', 'inline', 'inline-prefix' ) ) ) {
+		if ( in_array( $separator, array( 'no_spacer', 'inline', 'inline-prefix' ) ) ) {
 			return;
 		}
 		?>
 
-		<div class="pp-heading-separator <?php echo $settings->heading_separator; ?> pp-<?php echo esc_attr( $settings->heading_alignment ); ?>">
+		<div class="pp-heading-separator <?php echo esc_attr( $separator ); ?> pp-<?php echo esc_attr( $settings->heading_alignment ); ?>">
 		<?php
 		if ( 'line_only' === $separator ) {
 			$this->render_separator_line_only();
@@ -493,7 +493,8 @@ FLBuilder::register_module(
 							'type'       => 'align',
 							'label'      => __('Alignment', 'bb-powerpack'),
 							'default'    => 'center',
-							'responsive' => true
+							'responsive' => true,
+							'sanitize'   => array('pp_esc_align', 'center')
 						),
 					)
 				),

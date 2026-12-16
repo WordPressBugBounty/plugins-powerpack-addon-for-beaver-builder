@@ -113,8 +113,9 @@ FLBuilder::register_module('PPLineSeparatorModule', array(
                     ),
                     'separator_alignment'    => array(
                         'type'      => 'align',
-                        'label'     => 'Separator Alignment',
+                        'label'     => __( 'Separator Alignment', 'bb-powerpack' ),
                         'default'   => 'center',
+                        'sanitize'   => array('pp_esc_align', 'center')
                     ),
                 ),
             ),

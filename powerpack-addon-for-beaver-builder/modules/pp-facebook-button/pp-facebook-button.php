@@ -151,6 +151,7 @@ FLBuilder::register_module( 'PPFBButtonModule', array(
 						'type'		=> 'align',
 						'label'		=> __('Alignment', 'bb-powerpack'),
 						'default'	=> 'left',
+						'sanitize'  => array( 'pp_esc_align', 'left' ),
 						'preview'	=> array(
 							'type'		=> 'css',
 							'selector'	=> '.fl-module-content',

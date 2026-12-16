@@ -14,7 +14,7 @@ if ( ! empty( $settings->height ) ) {
 	$attrs['data-height'] = esc_attr( $settings->height );
 }
 if ( isset( $settings->layout ) && ! empty( $settings->layout ) ) {
-	$attrs['data-chrome'] = implode( ' ', $settings->layout );
+	$attrs['data-chrome'] = esc_attr( implode( ' ', $settings->layout ) );
 }
 if ( ! empty( $settings->tweet_limit ) && absint( $settings->tweet_limit ) ) {
 	$attrs['data-tweet-limit'] = absint( $settings->tweet_limit );

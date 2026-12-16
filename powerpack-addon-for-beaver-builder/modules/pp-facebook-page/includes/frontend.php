@@ -7,7 +7,8 @@ if ( ! empty( $settings->page_url ) ) {
 	$page_url = esc_url( do_shortcode( $settings->page_url ) );
 
 	$attrs['data-href']          = $page_url;
-	$attrs['data-tabs']          = implode( ',', $settings->layout );
+	//$attrs['data-tabs']          = implode( ',', $settings->layout );
+	$attrs['data-show-posts']    = 'true';
 	$attrs['data-width']         = esc_attr( $settings->width );
 	$attrs['data-height']        = esc_attr( $settings->height );
 	$attrs['data-small-header']  = ( 'yes' == $settings->small_header ) ? 'true' : 'false';
@@ -20,7 +21,7 @@ if ( ! empty( $settings->page_url ) ) {
 	foreach ( $attrs as $key => $value ) {
 		$attr .= $key;
 		if ( ! empty( $value ) ) {
-			$attr .= '=' . $value;
+			$attr .= '="' . $value . '"';
 		}
 
 		$attr .= ' ';
