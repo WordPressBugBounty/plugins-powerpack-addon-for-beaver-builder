@@ -189,20 +189,30 @@ class BB_PowerPack_WPML {
                         'editor_type'       => 'LINE'
                     ),
                     array(
-                        'field'             => 'button_link_1',
+                        'field'             => 'button_1_link',
                         'type'              => __('Dual Button 1 - Link', 'bb-powerpack'),
                         'editor_type'       => 'LINK'
                     ),
+                    array(
+						'field'       => 'title_attr_1',
+						'type'        => __( 'Dual Button 1 - Attribute Text', 'bb-powerpack' ),
+						'editor_type' => 'LINE',
+					),
                     array(
                         'field'             => 'button_2_title',
                         'type'              => __('Dual Button 2 - Text', 'bb-powerpack'),
                         'editor_type'       => 'LINE'
                     ),
                     array(
-                        'field'             => 'button_link_2',
+                        'field'             => 'button_2_link',
                         'type'              => __('Dual Button 2 - Link', 'bb-powerpack'),
                         'editor_type'       => 'LINK'
                     ),
+                    array(
+						'field'       => 'title_attr_2',
+						'type'        => __( 'Dual Button 2 - Attribute Text', 'bb-powerpack' ),
+						'editor_type' => 'LINE',
+					),
                 )
             ),
             'pp-fancy-heading'      => array(
@@ -466,6 +476,11 @@ class BB_PowerPack_WPML {
             ),
             'pp-heading'            => array(
                 'fields'                => array(
+                    array(
+						'field'       => 'prefix_text',
+						'type'        => __( 'Smart Heading - Prefix Text', 'bb-powerpack' ),
+						'editor_type' => 'LINE',
+					),
                     array(
                         'field'             => 'heading_title',
                         'type'              => __('Smart Heading - Title', 'bb-powerpack'),

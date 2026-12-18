@@ -4,7 +4,7 @@ Tags: beaver builder, beaver builder free, beaver addons, beaver builder addon, 
 Requires at least: 4.6
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 1.3.4.1
+Stable tag: 1.3.4.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,13 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 
 == Changelog ==
+
+= 1.3.4.2 - December 18, 2026 =
+*	Security: Contact Form 7 Styler - Further content injection vulnerability hardening
+*	Fix: Icons/Number List - WPML compatibility issue
+*	Fix: Dual Button - Link was not being detected by WPML
+*	Fix: Dual Button - Title attribute was not being detected by WPML
+*	Fix: Smart Headings - Prefix text was not being detected by WPML
 
 = 1.3.4.1 - December 16, 2026 =
 *	Security: Info Box - Further XSS vulnerability hardening

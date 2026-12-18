@@ -25,6 +25,21 @@ class WPML_PP_Business_Hours extends WPML_Beaver_Builder_Module_With_Items {
 			case 'status_text':
 				return 'LINE';
 
+			case 'str_sunday':
+				return 'LINE';
+			case 'str_monday':
+				return 'LINE';
+			case 'str_tuesday':
+				return 'LINE';
+			case 'str_wednesday':
+				return 'LINE';
+			case 'str_thursday':
+				return 'LINE';
+			case 'str_friday':
+				return 'LINE';
+			case 'str_saturday':
+				return 'LINE';
+
 			default:
 				return '';
 		}
