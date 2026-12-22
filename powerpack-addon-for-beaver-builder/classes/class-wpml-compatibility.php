@@ -25,7 +25,43 @@ class BB_PowerPack_WPML {
                 'integration-class'     => 'WPML_PP_Tabs'
             ),
             'pp-business-hours'      => array(
-                'fields'                => array(),
+                'fields' => array(
+					array(
+						'field' => 'str_sunday',
+						'type' => __( 'Business Hours - Sunday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+					array(
+						'field' => 'str_monday',
+						'type' => __( 'Business Hours - Monday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+					array(
+						'field' => 'str_tuesday',
+						'type' => __( 'Business Hours - Tuesday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+					array(
+						'field' => 'str_wednesday',
+						'type' => __( 'Business Hours - Wednesday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+					array(
+						'field' => 'str_thursday',
+						'type' => __( 'Business Hours - Thursday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+					array(
+						'field' => 'str_friday',
+						'type' => __( 'Business Hours - Friday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+					array(
+						'field' => 'str_saturday',
+						'type' => __( 'Business Hours - Saturday', 'bb-powerpack' ),
+						'editor_type' => 'LINE'
+					),
+				),
                 'integration-class'     => 'WPML_PP_Business_Hours'
             ),
             'pp-notifications'      => array(
@@ -305,13 +341,7 @@ class BB_PowerPack_WPML {
                 'integration-class'     => 'WPML_PP_Hover_Cards_2'
             ),
             'pp-iconlist'       => array(
-                'fields'            => array(
-                    array(
-                        'field'         => 'list_items',
-                        'type'          => __('Icon List - Item', 'bb-powerpack'),
-                        'editor_type'   => 'LINE'
-                    )
-                ),
+                'fields'            => array(),
                 'integration-class'     => 'WPML_PP_Icon_List'
             ),
             'pp-image'              => array(
