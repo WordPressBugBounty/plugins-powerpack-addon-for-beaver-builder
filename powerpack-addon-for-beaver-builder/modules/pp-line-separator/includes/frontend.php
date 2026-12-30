@@ -12,7 +12,7 @@
 				</div>
 			<?php } else { ?>
 				<div class="pp-line-separator pp-image-wrap">
-					<img class="pp-icon-image pp-type-<?php echo esc_attr( $settings->icon_image_select ); ?>" src="<?php echo wp_get_attachment_url( absint($settings->separator_image) ); ?>" alt="<?php echo pp_get_image_alt($settings->separator_image); ?>" />
+					<img class="pp-icon-image pp-type-<?php echo esc_attr( $settings->icon_image_select ); ?>" src="<?php echo esc_url( wp_get_attachment_url( absint( $settings->separator_image ) ) ); ?>" alt="<?php echo esc_attr( pp_get_image_alt( $settings->separator_image ) ); ?>" />
 				</div>
 			<?php } ?>
 		</div>
@@ -26,7 +26,7 @@
 					</div>
 				<?php } else { ?>
 					<div class="pp-line-separator pp-image-wrap">
-						<img class="pp-icon-image" src="<?php echo wp_get_attachment_url( absint($settings->separator_image) ); ?>" alt="<?php echo pp_get_image_alt($settings->separator_image); ?>" />
+						<img class="pp-icon-image" src="<?php echo esc_url( wp_get_attachment_url( absint( $settings->separator_image ) ) ); ?>" alt="<?php echo esc_attr( pp_get_image_alt( $settings->separator_image ) ); ?>" />
 					</div>
 				<?php } ?>
 			</div>

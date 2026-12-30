@@ -4,7 +4,7 @@ Tags: beaver builder, beaver builder free, beaver addons, beaver builder addon, 
 Requires at least: 4.6
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 1.3.4.3
+Stable tag: 1.3.4.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -199,6 +199,9 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 
 == Changelog ==
+
+= 1.3.4.4 - December 30, 2026 =
+*	Security: Divider - Escaped alt attribute for separator image
 
 = 1.3.4.3 - December 22, 2026 =
 *	Security: Row Extension - Potential XSS vulnerability hardening
